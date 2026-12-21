@@ -41,7 +41,13 @@ describe("design tokens (glass UI contract)", () => {
   });
 
   it("defines glass and clay tokens for both light and dark themes", () => {
-    for (const token of ["--glass-bg", "--glass-border", "--glow-ambient", "--clay-bg", "--clay-shadow"]) {
+    for (const token of [
+      "--glass-bg",
+      "--glass-border",
+      "--glow-ambient",
+      "--clay-bg",
+      "--clay-shadow",
+    ]) {
       expect(styles.split(token).length - 1).toBeGreaterThanOrEqual(2);
     }
   });
